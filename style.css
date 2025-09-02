@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 200vh;
+}
+
+/* Static Position */
+.static {
+    background: rgb(235, 127, 127);
+    text-align: center;
+    padding: 2rem;
+    bottom: 0;
+    position: static;
+}
+
+/* Relative Position */
+.div-relative {
+    background: blue;
+    width: 200px;
+    height: 200px;
+    bottom: 50px;
+    position: relative;
+    color: white;
+}
+
+/* Absolute Position */
+.absolute {
+    position: absolute;
+    background: white;
+    color: black;
+    bottom: 0;
+    right: 0;
+    margin: 10px;
+}
+
+/* Fixed Position */
+.fixed {
+     background: grey;
+     text-align: center;
+     padding: 2rem;
+     position: fixed;
+     width: 100%;
+     bottom: 20px;
+}
+
+/* Sticky Position */
+.sticky {
+     background: pink;
+     text-align: center;
+     padding: 2rem;
+     position: sticky;
+     width: 100%;
+     top: 20px;
+}
